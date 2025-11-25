@@ -1,0 +1,28 @@
+# VCS metadata
+.git
+.gitignore
+
+# IDE / editor configs
+.idea
+.vscode
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.env
+.venv
+venv/
+env/
+
+# OS / misc
+.DS_Store
+
+# Notebooks and large data (if added later)
+*.ipynb
+notebooks/
+data/
+dataset/
